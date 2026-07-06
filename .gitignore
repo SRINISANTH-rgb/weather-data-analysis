@@ -1,0 +1,17 @@
+# Virtual environment
+dslab/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporarily ignore offline cloud-only files causing git add errors
+food_and_drink_books.csv
+multi_page_scrape.py
+csk.py
+
